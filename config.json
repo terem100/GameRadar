@@ -27,5 +27,17 @@
     "dimensity",
     "mali",
     "helio"
+  ],
+  "telegram_channels": [
+    "Mobsik"
+  ],
+  "telegram_ignore": [
+    "дайджест",
+    "скачай игру по ссылке",
+    "обновлений на сайте",
+    "media is not supported"
+  ],
+  "fourpda_forums": [
+    1273
   ]
 }

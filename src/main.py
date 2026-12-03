@@ -52,11 +52,22 @@ DEFAULT_CONFIG = {
         "неофициальн*", "фанатск*", "эмулятор*",
     ],
     "compat_keywords": ["mediatek", "dimensity", "mali", "helio"],
+    "telegram_channels": ["Mobsik"],
+    "telegram_ignore": [
+        "дайджест",
+        "скачай игру по ссылке",
+        "обновлений на сайте",
+        "media is not supported",
+    ],
+    "fourpda_forums": [1273],
 }
 
 CFG: dict = dict(DEFAULT_CONFIG)
 GAMES: dict = {"games": []}
 STATE: dict = {"update_offset": 0, "games": {}}
+TG_POSTS: list = []
+FOURPDA_TOPICS: list = []
+FOURPDA_CURRENT_IDS: list = []
 PORT_RE = re.compile(r"$^")
 
 STOPWORDS = {
@@ -147,12 +158,12 @@ def fmt_money(value, currency: str = "") -> str:
     return f"{text} {cur}".strip()
 
 
-def get_with_retry(url: str, params=None, timeout: int = 30, attempts: int = 3):
+def get_with_retry(url: str, params=None, timeout: int = 30, attempts: int = 3, headers=None):
     delay = float(CFG.get("request_delay", 2.0))
     last = None
     for attempt in range(attempts):
         try:
-            resp = requests.get(url, params=params, headers=HTTP, timeout=timeout)
+            resp = requests.get(url, params=params, headers=headers or HTTP, timeout=timeout)
         except Exception as exc:  # noqa: BLE001
             last = exc
             time.sleep(delay)
@@ -307,6 +318,139 @@ def google_news(title: str, extra_queries=None):
     return out
 
 
+def telegram_channel_posts(channel: str):
+    """Последние посты публичного канала через веб-превью t.me/s/<channel>."""
+    channel = channel.strip().lstrip("@")
+    resp = get_with_retry(f"https://t.me/s/{channel}")
+    items = []
+    for block in re.split(r'<div class="tgme_widget_message_wrap', resp.text)[1:]:
+        post = re.search(r'data-post="([^"/]+)/(\d+)"', block)
+        body = re.search(
+            r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>',
+            block,
+            re.S,
+        )
+        if not post or not body:
+            continue
+        raw = body.group(1)
+        text = re.sub(r"<br\s*/?>", "\n", raw)
+        text = re.sub(r"<[^>]+>", "", text)
+        text = html.unescape(text).strip()
+        if not text:
+            continue
+        date = re.search(r'<time[^>]*datetime="([^"]+)"', block)
+        flat = " ".join(text.split())
+        items.append({
+            "origin": "telegram",
+            "title": (flat[:140] + ("…" if len(flat) > 140 else "")) or f"Пост {post.group(2)}",
+            "text": text,
+            "link": f"https://t.me/{post.group(1)}/{post.group(2)}",
+            "guid": f"tg:{post.group(1)}:{post.group(2)}",
+            "published": date.group(1) if date else "",
+            "source": f"@{post.group(1)}",
+        })
+    return items
+
+
+def load_telegram_posts() -> None:
+    global TG_POSTS
+    TG_POSTS = []
+    for channel in CFG.get("telegram_channels") or []:
+        channel = str(channel).strip()
+        if not channel:
+            continue
+        try:
+            posts = telegram_channel_posts(channel)
+            TG_POSTS.extend(posts)
+            print(f"[tg] @{channel.lstrip('@')}: {len(posts)} posts")
+        except Exception as exc:  # noqa: BLE001
+            print(f"[tg] @{channel}: {exc}", file=sys.stderr)
+
+
+def is_ignored(item) -> bool:
+    text = (item.get("text") or item.get("title") or "").lower()
+    return any(str(p).lower() in text for p in CFG.get("telegram_ignore") or [])
+
+
+FOURPDA_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "ru-RU,ru;q=0.9,en;q=0.8",
+}
+
+
+def parse_fourpda_topics(page: str):
+    topics = {}
+    pattern = re.compile(r'href="([^"]*showtopic=(\d+)[^"]*)"[^>]*>(.*?)</a>', re.S)
+    for match in pattern.finditer(page):
+        topic_id = match.group(2)
+        title = re.sub(r"<[^>]+>", "", match.group(3))
+        title = re.sub(r"\s+", " ", html.unescape(title)).strip()
+        if len(title) < 4 or title.lower().startswith("обновите"):
+            continue
+        if topic_id in topics and len(topics[topic_id]["title"]) >= len(title):
+            continue
+        topics[topic_id] = {
+            "origin": "4pda",
+            "id": topic_id,
+            "title": title[:160],
+            "text": title,
+            "link": f"https://4pda.to/forum/index.php?showtopic={topic_id}",
+            "guid": f"4pda:{topic_id}",
+            "published": "",
+            "source": "4PDA",
+        }
+    return list(topics.values())
+
+
+def load_fourpda_topics() -> None:
+    global FOURPDA_TOPICS, FOURPDA_CURRENT_IDS
+    FOURPDA_TOPICS = []
+    FOURPDA_CURRENT_IDS = []
+    forums = CFG.get("fourpda_forums") or []
+    if not forums:
+        return
+
+    all_topics = []
+    for forum in forums:
+        try:
+            resp = get_with_retry(
+                f"https://4pda.to/forum/index.php?showforum={forum}",
+                headers=FOURPDA_HEADERS,
+            )
+            resp.encoding = "windows-1251"
+            parsed = parse_fourpda_topics(resp.text)
+            all_topics.extend(parsed)
+            print(f"[4pda] forum {forum}: {len(parsed)} topics")
+        except Exception as exc:  # noqa: BLE001
+            print(f"[4pda] forum {forum}: {exc}", file=sys.stderr)
+
+    FOURPDA_CURRENT_IDS = [t["id"] for t in all_topics]
+    seen = {str(x) for x in STATE.get("4pda_seen") or []}
+
+    if not STATE.get("4pda_baseline"):
+        STATE["4pda_seen"] = FOURPDA_CURRENT_IDS[-3000:]
+        STATE["4pda_baseline"] = True
+        print("[4pda] baseline: текущие темы запомнены, уведомлений не будет")
+        return
+
+    FOURPDA_TOPICS = [t for t in all_topics if t["id"] not in seen]
+    print(f"[4pda] новых тем: {len(FOURPDA_TOPICS)}")
+
+
+def mark_fourpda_seen() -> None:
+    if not FOURPDA_CURRENT_IDS:
+        return
+    seen = [str(x) for x in STATE.get("4pda_seen") or []]
+    seen_set = set(seen)
+    for topic_id in FOURPDA_CURRENT_IDS:
+        if topic_id not in seen_set:
+            seen.append(topic_id)
+            seen_set.add(topic_id)
+    STATE["4pda_seen"] = seen[-3000:]
+
+
 def build_port_re():
     parts = []
     for word in CFG.get("port_keywords") or []:
@@ -380,8 +524,15 @@ def is_relevant(game, item_title: str) -> bool:
 
 
 def news_ts(item) -> float:
+    raw = str(item.get("published") or "").strip()
+    if not raw:
+        return 0.0
     try:
-        return parsedate_to_datetime(item.get("published", "")).timestamp()
+        return parsedate_to_datetime(raw).timestamp()
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        return datetime.fromisoformat(raw.replace("Z", "+00:00")).timestamp()
     except Exception:  # noqa: BLE001
         return 0.0
 
@@ -456,23 +607,51 @@ def check_news(game, gs):
     seen = list(gs.get("seen_news") or [])
     seen_set = set(seen)
     found = []
-    for item in google_news(game["title"], game.get("queries")):
+
+    candidates = list(google_news(game["title"], game.get("queries")))
+    candidates += TG_POSTS
+    candidates += FOURPDA_TOPICS
+
+    for item in candidates:
         digest = sha1(item["guid"])
         if digest in seen_set:
             continue
         seen.append(digest)
         seen_set.add(digest)
-        if is_relevant(game, item["title"]) and is_fresh(item):
-            item["hash"] = digest
-            found.append(item)
+
+        if not is_fresh(item):
+            continue
+        if item.get("origin") == "telegram":
+            text = item.get("text") or ""
+            if is_ignored(item):
+                continue
+            if not matches_game(game, text):
+                continue
+            if not PORT_RE.search(text.lower()):
+                continue
+        elif item.get("origin") == "4pda":
+            if not matches_game(game, item["title"]):
+                continue
+        else:
+            if not is_relevant(game, item["title"]):
+                continue
+
+        item["hash"] = digest
+        found.append(item)
+
     gs["seen_news"] = seen[-800:]
 
     found.sort(key=news_ts, reverse=True)
     limit = int(CFG.get("max_items_per_game", 5))
     out = []
+    seen_titles = set()
     for item in found[:limit]:
-        marker = "⚙️ " if COMPAT_RE.search(item["title"] or "") else ""
-        line = f'🧩 {marker}<a href="{esc_attr(item["link"])}">{esc(item["title"])}</a>'
+        title = item["title"]
+        if title in seen_titles:
+            continue
+        seen_titles.add(title)
+        marker = "⚙️ " if COMPAT_RE.search(title or "") else ""
+        line = f'🧩 {marker}<a href="{esc_attr(item["link"])}">{esc(title)}</a>'
         if item.get("source"):
             line += f' <i>({esc(item["source"])})</i>'
         out.append(line)
@@ -484,6 +663,8 @@ def check_news(game, gs):
 def run_check() -> int:
     if not GAMES.get("games"):
         return 0
+    load_telegram_posts()
+    load_fourpda_topics()
     sent = 0
     store = STATE.setdefault("games", {})
     for game in GAMES["games"]:
@@ -519,6 +700,7 @@ def run_check() -> int:
             sent += 1
 
     STATE["last_run"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    mark_fourpda_seen()
     return sent
 
 
