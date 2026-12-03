@@ -426,17 +426,29 @@ def load_fourpda_topics() -> None:
         except Exception as exc:  # noqa: BLE001
             print(f"[4pda] forum {forum}: {exc}", file=sys.stderr)
 
-    FOURPDA_CURRENT_IDS = [t["id"] for t in all_topics]
+    ids = [t["id"] for t in all_topics]
+    FOURPDA_CURRENT_IDS = ids
+    numeric = [int(i) for i in ids if str(i).isdigit()]
+    current_max = max(numeric) if numeric else 0
     seen = {str(x) for x in STATE.get("4pda_seen") or []}
 
     if not STATE.get("4pda_baseline"):
-        STATE["4pda_seen"] = FOURPDA_CURRENT_IDS[-3000:]
+        STATE["4pda_seen"] = ids[-3000:]
         STATE["4pda_baseline"] = True
-        print("[4pda] baseline: текущие темы запомнены, уведомлений не будет")
+        STATE["4pda_max_id"] = current_max
+        print(f"[4pda] baseline: {len(ids)} тем, max id {current_max}")
         return
 
-    FOURPDA_TOPICS = [t for t in all_topics if t["id"] not in seen]
-    print(f"[4pda] новых тем: {len(FOURPDA_TOPICS)}")
+    # Только реально новые темы: id больше всех, что мы уже видели.
+    # Старые темы, поднятые новым сообщением, имеют меньший id — их игнорируем.
+    limit = int(STATE.get("4pda_max_id") or 0)
+    FOURPDA_TOPICS = [
+        t for t in all_topics
+        if t["id"] not in seen
+        and str(t["id"]).isdigit()
+        and int(t["id"]) > limit
+    ]
+    print(f"[4pda] новых тем: {len(FOURPDA_TOPICS)} (id > {limit})")
 
 
 def mark_fourpda_seen() -> None:
@@ -449,6 +461,10 @@ def mark_fourpda_seen() -> None:
             seen.append(topic_id)
             seen_set.add(topic_id)
     STATE["4pda_seen"] = seen[-3000:]
+
+    numeric = [int(i) for i in FOURPDA_CURRENT_IDS if str(i).isdigit()]
+    if numeric:
+        STATE["4pda_max_id"] = max(int(STATE.get("4pda_max_id") or 0), max(numeric))
 
 
 def build_port_re():
