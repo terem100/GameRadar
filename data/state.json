@@ -1,5 +1,131 @@
 {
   "update_offset": 0,
-  "last_daily": null,
-  "games": {}
+  "last_daily": "2026-12-04",
+  "games": {
+    "606160": {
+      "last_price": 880.0
+    },
+    "1710820": {
+      "last_price": 628.0
+    },
+    "2747330": {
+      "last_price": 308.0
+    },
+    "2377280": {
+      "last_price": 2499.0
+    },
+    "1601570": {
+      "last_price": 1510.0
+    },
+    "598550": {
+      "last_price": 1099.0
+    },
+    "1153410": {
+      "last_price": 1200.0
+    },
+    "284160": {
+      "last_price": 880.0
+    },
+    "2473350": {
+      "last_price": 759.0
+    },
+    "557340": {
+      "last_price": 710.0
+    },
+    "1699230": {
+      "last_price": 690.0
+    },
+    "749250": {
+      "last_price": 299.0
+    },
+    "1783560": {
+      "last_price": 960.0
+    },
+    "colin-mcrae-rally-2005": {
+      "seen_news": []
+    },
+    "battlefield-bad-company": {
+      "seen_news": []
+    },
+    "battlefield-bad-company-2": {
+      "seen_news": []
+    },
+    "colin-mcrae-dirt": {
+      "seen_news": []
+    },
+    "dirt-2": {
+      "seen_news": []
+    },
+    "dirt-3": {
+      "seen_news": []
+    },
+    "dirt-4": {
+      "seen_news": []
+    },
+    "richard-burns-rally": {
+      "seen_news": []
+    },
+    "wreckfest": {
+      "seen_news": []
+    },
+    "kane-lynch-dead-men": {
+      "seen_news": []
+    },
+    "kane-lynch-2-dog-days": {
+      "seen_news": []
+    },
+    "dirt-rally": {
+      "seen_news": [
+        "efe0f5e7a43776d0148dba24752b7b8cd2d27585"
+      ]
+    },
+    "dirt-rally-2-0": {
+      "seen_news": [
+        "efe0f5e7a43776d0148dba24752b7b8cd2d27585"
+      ]
+    },
+    "v-rally-4": {
+      "seen_news": []
+    },
+    "gravel": {
+      "seen_news": [
+        "c1039e681127caee60c13c0a2a1e689df6bb11b9",
+        "4125a9f5d654e962f93618ac42daf5f17ac2331a",
+        "6ae842eaa6f10053e12dad3cba963a6adba823fe",
+        "a3133b819bb57fffc4591850133225974fd472cc",
+        "1c12fe7f38e89017e835b1cafc8b024d96d90589",
+        "818afea171758376c8db9cb89ce5edbbeb915a37",
+        "4502079109af8a18a1e6832409ce52d654142b76",
+        "228ca458556889ad149b67fec711f3f6a33938ce",
+        "2b4cc84f9539f73b65dc4b8f50676c865a5a2f7b",
+        "985109cd13f238020173d03756a658e2b8a08750",
+        "440282ba21bf9d690fd07481af387f5125f9a76f",
+        "03e15ee9d6027c8b2007c8b95906594c932971e3",
+        "10789dad92844fab971b25f5c3b1aaa5625d354a",
+        "e4a0f3db16ad6a7010cd186dce8318932a1f7ac2",
+        "2fd8204c2293382d012902ef4ccd2c02f5acc772"
+      ]
+    },
+    "firewatch": {
+      "seen_news": []
+    },
+    "mafia-ii": {
+      "seen_news": [
+        "bb19588298de9bc53d73ef3b6503025384db4c97",
+        "e9eea088f64cbba4f6aa773856492e9c8dd9a3a9",
+        "ee0536c44e4d5638d25a21d9af5edfaa4963c63d",
+        "d057a02a11c3db8cce5f138e7a853606494a1923",
+        "5d48dff0f63d91b504733a76702b313c17e43772",
+        "f1e6863367cd552be6f7eb1958094ad557fa9ebe",
+        "7524f6fd5d25ce4c926c5e7a73ffab06f0fae43a",
+        "3e65a3535a7a90788cd46bee6f7dda1f2f88c7fb",
+        "f4e351c676f352897f3cd2b79891d6a8558c4035",
+        "9d4560ce46aedf1032e4826623769d8d22fd2876"
+      ]
+    },
+    "need-for-speed-the-run": {
+      "seen_news": []
+    }
+  },
+  "last_run": "2026-12-03T21:59:20+00:00"
 }
