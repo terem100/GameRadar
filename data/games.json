@@ -1,0 +1,428 @@
+{
+  "games": [
+    {
+      "appid": 606160,
+      "title": "Routine",
+      "max_price": 400,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 1710820,
+      "title": "Cleared Hot",
+      "max_price": 300,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 2747330,
+      "title": "Species: Unknown",
+      "max_price": 200,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 2377280,
+      "title": "Eriksholm: The Stolen Dream",
+      "max_price": 500,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 1601570,
+      "title": "The Alters",
+      "max_price": 400,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 598550,
+      "title": "HUNTDOWN",
+      "max_price": 200,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 1153410,
+      "title": "JDM: Japanese Drift Master",
+      "max_price": 250,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 284160,
+      "title": "BeamNG.drive",
+      "max_price": 350,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 2473350,
+      "title": "HUNTDOWN: OVERTIME",
+      "max_price": 200,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 557340,
+      "title": "My Friend Pedro",
+      "max_price": 150,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 1699230,
+      "title": "Hail to the Rainbow",
+      "max_price": 250,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 749250,
+      "title": "7th Sector",
+      "max_price": 100,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": 1783560,
+      "title": "The Last Caretaker",
+      "max_price": 250,
+      "currency": "RUB",
+      "watch_price": true,
+      "watch_ports": false,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Colin McRae Rally 2005",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bcolin\\s+mcrae\\s+rally\\s*2005\\b"
+      ],
+      "aliases": [
+        "CMR 2005",
+        "Colin McRae Rally 05"
+      ],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Battlefield: Bad Company",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bbattlefield\\s*:?\\s*bad\\s+company\\b(?!\\s*2)"
+      ],
+      "aliases": [
+        "BFBC"
+      ],
+      "queries": [
+        "\"{title}\" (android OR \"PC port\" OR порт OR native)"
+      ],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Battlefield: Bad Company 2",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bbattlefield\\s*:?\\s*bad\\s+company\\s*2\\b"
+      ],
+      "aliases": [
+        "BFBC2"
+      ],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Colin McRae: DiRT",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bdirt\\b(?!\\s*(?:2|3|4|5|rally))"
+      ],
+      "aliases": [
+        "Colin McRae Dirt",
+        "Colin McRae: DiRT"
+      ],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "DiRT 2",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bdirt\\s*2\\b"
+      ],
+      "aliases": [],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "DiRT 3",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bdirt\\s*3\\b"
+      ],
+      "aliases": [],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "DiRT 4",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bdirt\\s*4\\b"
+      ],
+      "aliases": [],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Richard Burns Rally",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\brichard\\s+burns\\s+rally\\b"
+      ],
+      "aliases": [
+        "RBR"
+      ],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Wreckfest",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bwreckfest\\b(?!\\s*2)"
+      ],
+      "aliases": [],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Kane & Lynch: Dead Men",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bkane\\s*(?:&|and)\\s*lynch\\b(?!\\s*2)"
+      ],
+      "aliases": [],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Kane & Lynch 2: Dog Days",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bkane\\s*(?:&|and)\\s*lynch\\s*2\\b"
+      ],
+      "aliases": [],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "DiRT Rally",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bdirt\\s*rally\\b(?!\\s*2(?:\\.0)?)"
+      ],
+      "aliases": [],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "DiRT Rally 2.0",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bdirt\\s*rally\\s*2(?:\\.0)?\\b"
+      ],
+      "aliases": [
+        "DiRT Rally 2.0"
+      ],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "V-Rally 4",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bv\\s*-?\\s*rally\\s*4\\b"
+      ],
+      "aliases": [
+        "V-Rally 4",
+        "VRally 4"
+      ],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Gravel",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bgravel\\b"
+      ],
+      "aliases": [],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Firewatch",
+      "max_price": null,
+      "currency": "",
+      "patterns": [],
+      "aliases": [
+        "Firewatch"
+      ],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Mafia II",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\bmafia\\s*(?:ii|2)\\b"
+      ],
+      "aliases": [
+        "Mafia II",
+        "Mafia 2"
+      ],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    },
+    {
+      "appid": null,
+      "title": "Need for Speed: The Run",
+      "max_price": null,
+      "currency": "",
+      "patterns": [
+        "\\b(?:need\\s+for\\s+speed|nfs)\\s*:?\\s*the\\s+run\\b"
+      ],
+      "aliases": [
+        "NFS The Run"
+      ],
+      "queries": [],
+      "watch_price": false,
+      "watch_ports": true,
+      "watch_release": false,
+      "enabled": true
+    }
+  ]
+}

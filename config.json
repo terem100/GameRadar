@@ -1,0 +1,31 @@
+{
+  "region": "ru",
+  "language": "russian",
+  "daily_time": "09:00",
+  "utc_offset": 3,
+  "news_window_days": 7,
+  "max_items_per_game": 5,
+  "request_delay": 2.0,
+  "port_keywords": [
+    "port",
+    "ports",
+    "porting",
+    "source port",
+    "remaster",
+    "remastered",
+    "android",
+    "apk",
+    "nintendo switch",
+    "порт*",
+    "ремастер*",
+    "неофициальн*",
+    "фанатск*",
+    "эмулятор*"
+  ],
+  "compat_keywords": [
+    "mediatek",
+    "dimensity",
+    "mali",
+    "helio"
+  ]
+}
