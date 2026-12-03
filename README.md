@@ -196,6 +196,44 @@ python -m src.main --check
 - Google News иногда отвечает **429** — встроены паузы и 3 ретрая; если игра пропущена, она проверится на следующий день.
 - Полная проверка 31 игры занимает ~2–3 минуты (лимит job — 10 минут).
 - GitHub cron может опаздывать на 5–20 минут; команды бота обрабатываются на каждом запуске (cron каждые 5 минут), обычно в течение ~10 минут.
+- **В конце 2026 у GitHub массово не срабатывают расписания** (`schedule` не создаёт запуски, ручной `workflow_dispatch` работает). Если в Actions нет запусков по расписанию — используйте внешний cron, см. ниже.
+
+---
+
+## Если GitHub не запускает расписание
+
+Симптом: в **Actions** есть только ручные запуски (`workflow_dispatch`), записей `schedule` нет, бот не отвечает на команды.
+
+Обход — внешний бесплатный cron, который дёргает `workflow_dispatch` каждые 5 минут.
+
+### 1. Токен GitHub
+
+1. Открой https://github.com/settings/personal-access-tokens/new
+2. **Token name:** `gamewatch-cron`
+3. **Expiration:** 90 дней (потом продлить)
+4. **Repository access:** Only select repositories → **GameRadar**
+5. **Permissions → Repository permissions → Actions: Read and write**
+6. **Generate token** и скопируй (`github_pat_...`)
+
+### 2. Задание на cron-job.org
+
+1. Зарегистрируйся на https://cron-job.org (бесплатно).
+2. **Create cronjob**:
+   - **Title:** `gamewatch`
+   - **URL:** `https://api.github.com/repos/terem100/GameRadar/actions/workflows/watch.yml/dispatches`
+   - **Request method:** `POST`
+   - **Headers:**
+     - `Authorization: Bearer github_pat_...`
+     - `Accept: application/vnd.github+json`
+     - `Content-Type: application/json`
+   - **Request body:** `{"ref":"main"}`
+   - **Schedule:** every 5 minutes
+3. Сохрани и нажми **TEST RUN** — должен быть ответ **204 No Content** (успех).
+4. Включи задание.
+
+Дальше каждые 5 минут GitHub запускает workflow: бот забирает команды, отвечает и раз в сутки делает полную проверку (09:00 МСК). Ручной кнопки **Run workflow** больше не нужно.
+
+Токен хранится только на cron-job.org и даёт доступ лишь к Actions одного репозитория. Если не нужен — удали задание и отзови токен.
 - Совместимость порта с Dimensity 8300 Ultra бот не определяет — только помечает ⚙️ новости, где упомянут MediaTek/Mali. Проверять всё равно по описанию порта.
 - GitHub отключает расписания после 60 дней без активности, но бот сам коммитит состояние `data/`, так что активность есть.
 
