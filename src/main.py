@@ -585,7 +585,7 @@ def check_price(game, data, gs):
     if notified is not None and final >= float(notified):
         return out
 
-    line = f"💰 <b>Цена {fmt_money(final, currency)}</b>"
+    line = f"#скидка 💰 <b>Цена {fmt_money(final, currency)}</b>"
     if discount:
         line += f" (−{discount}%, обычно {fmt_money(initial, currency)})"
     line += (
@@ -667,7 +667,7 @@ def check_news(game, gs):
             continue
         seen_titles.add(title)
         marker = "⚙️ " if COMPAT_RE.search(title or "") else ""
-        line = f'🧩 {marker}<a href="{esc_attr(item["link"])}">{esc(title)}</a>'
+        line = f'#порт 🧩 {marker}<a href="{esc_attr(item["link"])}">{esc(title)}</a>'
         if item.get("source"):
             line += f' <i>({esc(item["source"])})</i>'
         out.append(line)
