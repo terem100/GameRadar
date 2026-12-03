@@ -1,5 +1,5 @@
 {
-  "update_offset": 0,
+  "update_offset": 822784839,
   "last_daily": "2026-12-04",
   "games": {
     "606160": {
@@ -42,50 +42,328 @@
       "last_price": 960.0
     },
     "colin-mcrae-rally-2005": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "battlefield-bad-company": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "battlefield-bad-company-2": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "colin-mcrae-dirt": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "dirt-2": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "dirt-3": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "dirt-4": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "richard-burns-rally": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "wreckfest": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "kane-lynch-dead-men": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "kane-lynch-2-dog-days": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "dirt-rally": {
       "seen_news": [
-        "efe0f5e7a43776d0148dba24752b7b8cd2d27585"
+        "efe0f5e7a43776d0148dba24752b7b8cd2d27585",
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
       ]
     },
     "dirt-rally-2-0": {
       "seen_news": [
-        "efe0f5e7a43776d0148dba24752b7b8cd2d27585"
+        "efe0f5e7a43776d0148dba24752b7b8cd2d27585",
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
       ]
     },
     "v-rally-4": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "gravel": {
       "seen_news": [
@@ -103,11 +381,52 @@
         "03e15ee9d6027c8b2007c8b95906594c932971e3",
         "10789dad92844fab971b25f5c3b1aaa5625d354a",
         "e4a0f3db16ad6a7010cd186dce8318932a1f7ac2",
-        "2fd8204c2293382d012902ef4ccd2c02f5acc772"
+        "2fd8204c2293382d012902ef4ccd2c02f5acc772",
+        "2afe42923ffdbc4ce9e40720821e69b8173b8044",
+        "4610c13f056329ff9a57f6cb88e3f712fa86cd8f",
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
       ]
     },
     "firewatch": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     },
     "mafia-ii": {
       "seen_news": [
@@ -120,12 +439,54 @@
         "7524f6fd5d25ce4c926c5e7a73ffab06f0fae43a",
         "3e65a3535a7a90788cd46bee6f7dda1f2f88c7fb",
         "f4e351c676f352897f3cd2b79891d6a8558c4035",
-        "9d4560ce46aedf1032e4826623769d8d22fd2876"
+        "9d4560ce46aedf1032e4826623769d8d22fd2876",
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
       ]
     },
     "need-for-speed-the-run": {
-      "seen_news": []
+      "seen_news": [
+        "2530eec83d510c0a84c99cd844945b9a1863f7e4",
+        "c45fbc42d10d680bc7a7a1080420cc00fe4ce0b3",
+        "220a68b11baa7dc0b7e3d4a04db2d3eeaaa739a4",
+        "e87340f1cf8e67f80ea6d9b162f39be59d1147fa",
+        "7314d4b72e40328c19271c1cdef69ab2b0c58c49",
+        "78415d4a6645ef8fd74ab5fac82a81de456d78a9",
+        "e1628a2e7ecb643b8c6a60e30bb937fae3717e93",
+        "016f81247a9986efd8458be1bd4b7268d16c81e3",
+        "a4ed1857f1661265a7199890cd73858d394d93ff",
+        "8fe8b4b37108e00048e45f2720fa61d52cf2e924",
+        "121ecbf1a37fc34980a976c485ebb689c14f5967",
+        "dcd9f30e81dd833f88dbbbc8cccfb1c39376e234",
+        "1a3396b2be7735fadb9ea46d6f0162ea8b7c9c62",
+        "2aa4a06f41f715b3f99dda13286d31c0fba4c5c1",
+        "71360a61f5968ce247cfb8c81eeef450b2681b98",
+        "c14e9565c63a2e2d36034100c28ead492cf066b4",
+        "dd064ee44ff54fa8dd1f686deac7fda893c725bf",
+        "396a035b40e2f4df0ee0b1f31989982bdf22dff5",
+        "09a09e098c1fcd69c2ae6f70aad12592abae93ba"
+      ]
     }
   },
-  "last_run": "2026-12-03T21:59:20+00:00"
+  "last_run": "2026-12-03T23:08:26+00:00",
+  "4pda_seen": [],
+  "4pda_baseline": true,
+  "4pda_max_id": 0
 }
