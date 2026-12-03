@@ -16,11 +16,13 @@
     "android",
     "apk",
     "nintendo switch",
+    "native",
     "порт*",
     "ремастер*",
     "неофициальн*",
     "фанатск*",
-    "эмулятор*"
+    "эмулятор*",
+    "натив*"
   ],
   "compat_keywords": [
     "mediatek",

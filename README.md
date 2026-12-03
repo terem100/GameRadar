@@ -14,6 +14,8 @@ Telegram-бот, который **раз в день** проверяет:
 
 **Цены (порог в рублях):**
 
+Цена берётся напрямую из магазина — Steam Store API, регион из `config.json` (`ru`). Это фактическая цена со страницы игры, а не новость. Статьи и посты о скидках, распродажах и «подешевела» в ленту **не попадают**: у порт-новостей есть отдельный фильтр `price_news_patterns`.
+
 | Игра | Порог |
 |---|---|
 | Routine | ≤ 400 ₽ |
@@ -152,8 +154,9 @@ git push -u origin main
   "news_window_days": 7,
   "max_items_per_game": 5,
   "request_delay": 2.0,
-  "port_keywords": ["port", "android", "apk", "nintendo switch", "порт*", "..."],
+  "port_keywords": ["port", "android", "apk", "nintendo switch", "native", "порт*", "натив*", "..."],
   "compat_keywords": ["mediatek", "dimensity", "mali", "helio"],
+  "price_news_patterns": ["скидк", "распродаж", "подешев", "price drop", "on sale", "discount"],
   "telegram_channels": ["Mobsik"],
   "fourpda_forums": [1273]
 }
@@ -161,6 +164,7 @@ git push -u origin main
 
 - `*` в конце ключевого слова = префикс (`порт*` → порт, порта, порты, портом).
 - `request_delay` — пауза между запросами к Google News, чтобы не ловить 429.
+- `price_news_patterns` — регэкспы: новости с такими словами не присылаются как порт-новости (цены и скидки бот берёт только из магазина).
 - `telegram_channels` — список публичных каналов (без `@`), которые читаются через `t.me/s/`.
 - `fourpda_forums` — id разделов 4PDA; новые темы раздела становятся уведомлениями.
 - Регион влияет на цены Steam. Игры, недоступные в регионе (например, Witcher 3/Cyberpunk в `ru`), не дадут цену — поставьте `"region": "kz"` или `"us"`.

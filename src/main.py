@@ -48,8 +48,8 @@ DEFAULT_CONFIG = {
     "request_delay": 2.0,
     "port_keywords": [
         "port", "ports", "porting", "source port", "remaster", "remastered",
-        "android", "apk", "nintendo switch", "порт*", "ремастер*",
-        "неофициальн*", "фанатск*", "эмулятор*",
+        "android", "apk", "nintendo switch", "native",
+        "порт*", "ремастер*", "неофициальн*", "фанатск*", "эмулятор*", "натив*",
     ],
     "compat_keywords": ["mediatek", "dimensity", "mali", "helio"],
     "telegram_channels": ["Mobsik"],
@@ -60,6 +60,15 @@ DEFAULT_CONFIG = {
         "media is not supported",
     ],
     "fourpda_forums": [1273],
+    "price_news_patterns": [
+        r"скидк",
+        r"распродаж",
+        r"подешев",
+        r"цена\s+(?:снизил|упала|выросла)",
+        r"\bprice\s+(?:drop|cut)\b",
+        r"\bon\s+sale\b",
+        r"\bdiscount",
+    ],
 }
 
 CFG: dict = dict(DEFAULT_CONFIG)
@@ -69,6 +78,8 @@ TG_POSTS: list = []
 FOURPDA_TOPICS: list = []
 FOURPDA_CURRENT_IDS: list = []
 PORT_RE = re.compile(r"$^")
+COMPAT_RE = re.compile(r"$^")
+PRICE_NEWS_RE = re.compile(r"$^")
 
 STOPWORDS = {
     "the", "and", "for", "of", "with", "from", "a", "an", "in", "on", "to",
@@ -489,6 +500,18 @@ def build_compat_re():
     return re.compile("|".join(parts), re.IGNORECASE)
 
 
+def build_price_news_re():
+    parts = [str(p) for p in CFG.get("price_news_patterns") or [] if str(p).strip()]
+    if not parts:
+        return re.compile(r"$^")
+    return re.compile("|".join(parts), re.IGNORECASE)
+
+
+def looks_like_price_news(item) -> bool:
+    text = f'{item.get("title") or ""} {item.get("text") or ""}'
+    return bool(PRICE_NEWS_RE.search(text))
+
+
 def slug(text: str) -> str:
     value = re.sub(r"[^\w]+", "-", str(text).lower(), flags=re.UNICODE).strip("-")
     return value or "game"
@@ -585,7 +608,7 @@ def check_price(game, data, gs):
     if notified is not None and final >= float(notified):
         return out
 
-    line = f"#скидка 💰 <b>Цена {fmt_money(final, currency)}</b>"
+    line = f"#скидка 💰 <b>Steam: {fmt_money(final, currency)}</b>"
     if discount:
         line += f" (−{discount}%, обычно {fmt_money(initial, currency)})"
     line += (
@@ -636,6 +659,8 @@ def check_news(game, gs):
         seen_set.add(digest)
 
         if not is_fresh(item):
+            continue
+        if looks_like_price_news(item):
             continue
         if item.get("origin") == "telegram":
             text = item.get("text") or ""
@@ -989,7 +1014,7 @@ def is_daily_due() -> bool:
 
 # --------------------------------------------------------------------------- #
 def main() -> None:
-    global CFG, GAMES, STATE, PORT_RE, COMPAT_RE
+    global CFG, GAMES, STATE, PORT_RE, COMPAT_RE, PRICE_NEWS_RE
 
     CFG = {**DEFAULT_CONFIG, **load_json(CONFIG_PATH, {})}
     GAMES = load_json(GAMES_PATH, {"games": []})
@@ -998,6 +1023,7 @@ def main() -> None:
     STATE.setdefault("games", {})
     PORT_RE = build_port_re()
     COMPAT_RE = build_compat_re()
+    PRICE_NEWS_RE = build_price_news_re()
 
     try:
         handle_updates()
