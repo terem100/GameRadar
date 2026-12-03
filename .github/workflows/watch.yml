@@ -2,7 +2,8 @@ name: gamewatch
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # Минимальный интервал GitHub — 5 минут. Команды бота обрабатываются на каждом запуске.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       check:

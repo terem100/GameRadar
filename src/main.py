@@ -964,9 +964,13 @@ def handle_updates() -> None:
     offset = int(STATE.get("update_offset") or 0)
     data = tg("getUpdates", offset=offset, timeout=0, allowed_updates=["message"])
     if not data.get("ok"):
+        print(f"[tg] getUpdates failed: {data}", file=sys.stderr)
         return
 
-    for update in data.get("result") or []:
+    updates = data.get("result") or []
+    print(f"[tg] updates: {len(updates)}")
+
+    for update in updates:
         try:
             STATE["update_offset"] = int(update["update_id"]) + 1
         except (KeyError, TypeError, ValueError):
@@ -991,6 +995,7 @@ def handle_updates() -> None:
         except Exception as exc:  # noqa: BLE001
             reply = f"Ошибка: <code>{esc(exc)}</code>"
             print(f"[cmd] {text}: {exc}", file=sys.stderr)
+        print(f"[cmd] {text.split()[0]} from {chat}")
         if reply:
             tg(
                 "sendMessage",
@@ -1024,6 +1029,14 @@ def main() -> None:
     PORT_RE = build_port_re()
     COMPAT_RE = build_compat_re()
     PRICE_NEWS_RE = build_price_news_re()
+
+    print(
+        f"[cfg] token: {'set' if TOKEN else 'MISSING'}"
+        f" | chat: {'set' if CHAT_ID else 'auto'}"
+        f" | games: {len(GAMES['games'])}"
+        f" | offset: {STATE.get('update_offset') or 0}"
+        f" | last_daily: {STATE.get('last_daily')}"
+    )
 
     try:
         handle_updates()
