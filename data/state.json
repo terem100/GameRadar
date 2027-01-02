@@ -1,6 +1,6 @@
 {
   "update_offset": 822784854,
-  "last_daily": "2027-01-01",
+  "last_daily": "2027-01-02",
   "games": {
     "606160": {
       "last_price": 528.0
@@ -1228,7 +1228,8 @@
         "78e9ea13942ce624aa90929d52d1ddbb0274bb2a",
         "bc8931d6516a54459a2a039eac164a7c50e77f27",
         "9cce11ab008eceb286799492c977a9494e8284f0",
-        "c43d98c4c315de4c761632104abf512668cdc4db"
+        "c43d98c4c315de4c761632104abf512668cdc4db",
+        "c9f3873f39e8521597609a05e348447237bfb0f8"
       ]
     },
     "colin-mcrae-dirt": {
@@ -3625,7 +3626,8 @@
         "78e9ea13942ce624aa90929d52d1ddbb0274bb2a",
         "bc8931d6516a54459a2a039eac164a7c50e77f27",
         "9cce11ab008eceb286799492c977a9494e8284f0",
-        "c43d98c4c315de4c761632104abf512668cdc4db"
+        "c43d98c4c315de4c761632104abf512668cdc4db",
+        "e6c0dba5e86a9c8f76c6341c28e6989199ed20a4"
       ]
     },
     "kane-lynch-dead-men": {
@@ -4019,7 +4021,8 @@
         "78e9ea13942ce624aa90929d52d1ddbb0274bb2a",
         "bc8931d6516a54459a2a039eac164a7c50e77f27",
         "9cce11ab008eceb286799492c977a9494e8284f0",
-        "c43d98c4c315de4c761632104abf512668cdc4db"
+        "c43d98c4c315de4c761632104abf512668cdc4db",
+        "ee8e52946bb47f13bd97d34200318666756a9c53"
       ]
     },
     "kane-lynch-2-dog-days": {
@@ -4815,7 +4818,8 @@
         "78e9ea13942ce624aa90929d52d1ddbb0274bb2a",
         "bc8931d6516a54459a2a039eac164a7c50e77f27",
         "9cce11ab008eceb286799492c977a9494e8284f0",
-        "c43d98c4c315de4c761632104abf512668cdc4db"
+        "c43d98c4c315de4c761632104abf512668cdc4db",
+        "cd832d7dbc3e50593012b6b38480099fa2f06614"
       ]
     },
     "dirt-rally-2-0": {
@@ -5217,7 +5221,9 @@
         "78e9ea13942ce624aa90929d52d1ddbb0274bb2a",
         "bc8931d6516a54459a2a039eac164a7c50e77f27",
         "9cce11ab008eceb286799492c977a9494e8284f0",
-        "c43d98c4c315de4c761632104abf512668cdc4db"
+        "c43d98c4c315de4c761632104abf512668cdc4db",
+        "602bf7f942bcddd9ee45c5794f354accbe347c7e",
+        "cd832d7dbc3e50593012b6b38480099fa2f06614"
       ]
     },
     "v-rally-4": {
@@ -6207,7 +6213,14 @@
         "78e9ea13942ce624aa90929d52d1ddbb0274bb2a",
         "bc8931d6516a54459a2a039eac164a7c50e77f27",
         "9cce11ab008eceb286799492c977a9494e8284f0",
-        "c43d98c4c315de4c761632104abf512668cdc4db"
+        "c43d98c4c315de4c761632104abf512668cdc4db",
+        "d8ddd070117e587299008f2659a5f7a7535c0f46",
+        "3afd169066a67ad8c59fd6a1e12678f7cc872f03",
+        "f965dbebd36eac4cb5f15c99414e7b91035d5b4f",
+        "4c6c6b3767a6966c7bde108b8aed7cd1f3ee7bc0",
+        "d91b648b6804740bf1e602397c6eff4a530d08d7",
+        "058d0b808c3f23d6bd37070b1af11a3f6d6c1767",
+        "7430b978a81e7a5feb3eae93d007f132706fe53e"
       ]
     },
     "firewatch": {
@@ -7063,7 +7076,9 @@
         "78e9ea13942ce624aa90929d52d1ddbb0274bb2a",
         "bc8931d6516a54459a2a039eac164a7c50e77f27",
         "9cce11ab008eceb286799492c977a9494e8284f0",
-        "c43d98c4c315de4c761632104abf512668cdc4db"
+        "c43d98c4c315de4c761632104abf512668cdc4db",
+        "747e292938a2ec188cbbd7511cfc77326a0e85ef",
+        "fcf750a9880c99d36ce29e2904dc87505862fb37"
       ]
     },
     "need-for-speed-the-run": {
@@ -7468,7 +7483,7 @@
       ]
     }
   },
-  "last_run": "2027-01-01T11:30:17+00:00",
+  "last_run": "2027-01-02T07:09:22+00:00",
   "4pda_seen": [
     "1129980",
     "911304",
